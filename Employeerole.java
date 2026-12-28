@@ -30,7 +30,7 @@ class Manager extends Employee {
         return salary + (salary * 40 / 100);
     }
 }
-class Main {
+class Employeerole {
     public static void main(String[] args) {
         Scanner sc = new Scanner(System.in);
         String type = sc.nextLine();
