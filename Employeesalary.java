@@ -20,7 +20,7 @@ System.out.println("Bonus: " + (int)bonus);
 System.out.println("Total Salary: " + (int)calculateSalary());
 }
 }
-class Main {
+class Employeesalary {
 public static void main(String[] args) {
 Scanner sc = new Scanner(System.in);
 Employee e = new Employee();
