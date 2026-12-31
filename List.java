@@ -12,8 +12,6 @@ class Node {
 
 class LinkedList {
     Node head;
-
-    // Insert at beginning
     void insertAtBeginning(int id) {
         Node newNode = new Node(id);
 
@@ -23,7 +21,6 @@ class LinkedList {
         System.out.println("Student Registered Successfully");
     }
 
-    // Insert at end
     void insertAtEnd(int id) {
         Node newNode = new Node(id);
 
@@ -42,7 +39,6 @@ class LinkedList {
         System.out.println("Student Registered Successfully");
     }
 
-    // Delete registration
     void delete(int id) {
         if (head == null) {
             System.out.println("No Registrations Available");
@@ -69,7 +65,6 @@ class LinkedList {
         }
     }
 
-    // Search registration
     void search(int id) {
         Node temp = head;
 
@@ -85,7 +80,6 @@ class LinkedList {
         System.out.println("Registration ID " + id + " Not Found");
     }
 
-    // Display registrations
     void display() {
         if (head == null) {
             System.out.println("No Registrations Available");
