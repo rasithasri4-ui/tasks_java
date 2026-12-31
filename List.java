@@ -108,7 +108,7 @@ public class List {
         int choice, id;
 
         while (true) {
-            System.out.println("\n1. Register at Beginning");
+            System.out.println("1. Register at Beginning");
             System.out.println("2. Register at End");
             System.out.println("3. Cancel Registration");
             System.out.println("4. Search Registration");
